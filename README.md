@@ -171,19 +171,19 @@ Customer Churn Prediction/
 ## 10. Application Screenshots
 
 ### Dashboard Overview
-
+![Dashboard Overview](screenshots/dashboard.png)
 
 
 ### Customer Churn Prediction
-
+![Customer Prediction](screenshots/prediction.png)
 
 
 ### Business Analytics
-
+![Business Analytics](screenshots/analytics.png)
 
 
 ### Model Performance
-
+![Model Performance](screenshots/performance.png)
 
 
 ## 11. Installation & Setup
