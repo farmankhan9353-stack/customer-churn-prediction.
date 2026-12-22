@@ -1,173 +1,250 @@
 # Customer Churn Prediction & Intelligence Platform
 
-An end-to-end Data Science and Machine Learning project that analyses customer behaviour, predicts customer churn probability, and presents business insights through an interactive Streamlit application.
+An end-to-end Data Science and Machine Learning project that analyses customer behaviour, predicts customer churn probability, and delivers actionable business insights through an interactive Streamlit dashboard.
+
+**Developed by Farman Khan | B.Sc. Data Science**
+
+---
 
 ## 1. Project Overview
 
-Customer churn is a major challenge for subscription-based businesses. This project uses historical customer subscription data to explore churn patterns, train a classification model, estimate individual churn probability, and present insights in an interactive dashboard.
+Customer churn is a major challenge for subscription-based businesses. Losing customers directly affects revenue, customer lifetime value, and long-term business growth.
+
+This project uses the IBM Telco Customer Churn dataset to analyse customer behaviour, identify churn patterns, train a machine learning classification model, and estimate the probability of individual customers leaving a service.
+
+The project combines exploratory data analysis, machine learning, predictive analytics, and business intelligence in one interactive application.
 
 ## 2. Business Problem
 
-Businesses need to identify customers who may discontinue their subscriptions so that retention teams can investigate and respond appropriately.
+Businesses need to identify customers who are likely to discontinue their subscriptions so that retention teams can take proactive measures.
 
-The project aims to:
+The objectives are to:
+
 - Identify customers at risk of churning.
-- Explore customer and subscription characteristics associated with churn.
-- Estimate churn probability for an individual customer.
-- Present business and model-performance insights.
+- Understand customer behaviour and subscription patterns.
+- Analyse factors associated with customer churn.
+- Predict individual customer churn probability.
+- Present business insights through an interactive dashboard.
 
 ## 3. Dataset
 
-**Dataset:** IBM Telco Customer Churn dataset  
-**Records:** 7,043  
-**Columns in the supplied dataset:** 34  
-**Target:** Customer churn (`Churn Label` / `Churn Value`, depending on the modelling data)
+| Attribute         | Details                   |
+| ----------------- | ------------------------- |
+| Dataset           | IBM Telco Customer Churn  |
+| Total Records     | 7,043                     |
+| Original Columns  | 34                        |
+| Prediction Target | Customer Churn            |
+| Target Columns    | Churn Label / Churn Value |
 
-The dataset includes customer demographics, services, contract information, payment methods, tenure, monthly charges, total charges, and churn status.
+The dataset contains customer demographics, subscribed services, contract information, payment methods, tenure, monthly charges, total charges, and churn information.
 
-## 4. Technologies
+## 4. Technologies & Tools
 
-| Area | Tools |
-|---|---|
-| Programming | Python |
-| Data manipulation | Pandas, NumPy |
-| Visualisation | Matplotlib, Seaborn, Plotly |
-| Machine learning | Scikit-learn |
-| Model | Random Forest Classifier |
-| Application | Streamlit |
-| Model persistence | Joblib |
-| Development | VS Code, Google Colab |
+| Category                 | Technologies                |
+| ------------------------ | --------------------------- |
+| Programming              | Python                      |
+| Data Manipulation        | Pandas, NumPy               |
+| Data Visualisation       | Matplotlib, Seaborn, Plotly |
+| Machine Learning         | Scikit-learn                |
+| ML Algorithm             | Random Forest Classifier    |
+| Application Development  | Streamlit                   |
+| Model Persistence        | Joblib                      |
+| Development Environments | Google Colab, VS Code       |
 
-## 5. Workflow
+## 5. Project Workflow
 
-1. Load and inspect the customer dataset.
-2. Clean and prepare the data.
-3. Perform exploratory data analysis (EDA).
-4. Engineer and select modelling features.
-5. Preprocess numerical and categorical columns.
-6. Train a Random Forest classification model.
-7. Evaluate the model and select a classification threshold.
-8. Save the trained model and preprocessing pipeline.
-9. Build an interactive Streamlit application.
+1. Dataset loading and inspection.
+2. Data cleaning and preprocessing.
+3. Exploratory Data Analysis (EDA).
+4. Feature engineering.
+5. Numerical and categorical feature preprocessing.
+6. Random Forest model development.
+7. Model evaluation and threshold selection.
+8. Model persistence using Joblib.
+9. Interactive dashboard development using Streamlit.
 
-## 6. Model and Evaluation
+## 6. Model Development & Evaluation
 
-**Model:** Random Forest Classifier  
-**Task:** Binary classification (churn / no churn)
+**Algorithm:** Random Forest Classifier
+**Problem Type:** Binary Classification
+**Target:** Churn / No Churn
 
-The application currently displays the following evaluation results. Recheck these against the final saved model and test set before publishing:
+The following evaluation metrics are currently displayed by the application:
 
-| Metric | Displayed result |
-|---|---:|
-| Accuracy | 75.73% |
-| Precision | 52.89% |
-| Recall | 78.34% |
-| F1 score | 0.6315 |
-| ROC-AUC | 0.8532 |
+| Evaluation Metric | Result |
+| ----------------- | -----: |
+| Accuracy          | 75.73% |
+| Precision         | 52.89% |
+| Recall            | 78.34% |
+| F1 Score          | 0.6315 |
+| ROC-AUC           | 0.8532 |
 
-The classification threshold displayed in the application is approximately **0.4661**. The threshold should be calculated using validation data rather than the test set.
+**Classification Threshold:** Approximately 0.4661
 
-## 7. Application Features
+The threshold controls how predicted probabilities are converted into churn classifications. These results should be verified against the final saved evaluation results before being treated as the definitive model performance.
 
-### Dashboard overview
-- Total and churned customer counts.
-- Churn and retention rates.
-- Customer distribution charts.
-- Summary of customer charges and tenure.
+## 7. Interactive Application Features
 
-### Customer prediction
-- Form for entering customer and subscription details.
-- Estimated churn probability.
-- Churn classification based on the configured threshold.
-- Suggested retention actions.
+The Streamlit application contains four main sections.
 
-### Business analytics
+### Dashboard Overview
+
+- Total customer count.
+- Churned and retained customer counts.
+- Customer churn and retention rates.
+- Customer distribution visualisations.
+- Customer charges and tenure insights.
+
+### Customer Prediction
+
+- Interactive customer information form.
+- Individual churn probability estimation.
+- Churn classification using the configured threshold.
+- Suggested customer retention actions.
+
+### Business Analytics
+
 - Churn analysis by contract type.
 - Churn analysis by payment method.
-- Churn patterns by tenure.
+- Customer tenure analysis.
 - Monthly charges analysis.
-- Customer data explorer.
+- Customer data exploration.
 
-### Model performance
+### Model Performance
+
 - Accuracy, precision, recall, F1 score, and ROC-AUC.
 - Confusion matrix.
 - Classification threshold information.
+- Model evaluation insights.
 
-## 8. Repository Structure
+## 8. Exploratory Data Analysis Visualisations
+
+The project includes six exported visualisations:
+
+1. Customer churn distribution.
+2. Churn by contract type.
+3. Churn by payment method.
+4. Customer tenure by churn status.
+5. Monthly charges distribution.
+6. Numerical feature correlation heatmap.
+
+These visualisations help identify customer behaviour patterns and explore factors associated with churn.
+
+## 9. Project Structure
 
 ```text
 Customer Churn Prediction/
-├── data/                 # Source dataset (check dataset licence before sharing)
-├── models/               # Saved model / preprocessing artefacts
-├── notebooks/            # Analysis and model development notebook
-├── screenshots/          # Images used in this README
+│
+├── data/
+│   └── customer_dataset
+│
+├── models/
+│   ├── customer_churn_model.pkl
+│   └── model_metrics.json
+│
+├── notebooks/
+│   └── customer_churn_analysis.ipynb
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── prediction.png
+│   ├── analytics.png
+│   └── performance.png
+│
 ├── src/
-│   └── app.py             # Streamlit application
-├── visualizations/        # Exported charts generated during EDA
+│   ├── app.py
+│   └── styles.css
+│
+├── visualizations/
+│   ├── churn_distribution.png
+│   ├── churn_by_contract.png
+│   ├── churn_by_payment_method.png
+│   ├── churn_by_tenure.png
+│   ├── monthly_charges_analysis.png
+│   └── correlation_heatmap.png
+│
 ├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
 
-## 9. Run Locally
+## 10. Application Screenshots
 
-### Clone the repository
+### Dashboard Overview
+
+
+
+### Customer Churn Prediction
+
+
+
+### Business Analytics
+
+
+
+### Model Performance
+
+
+
+## 11. Installation & Setup
+
+### Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd customer-churn-prediction
 ```
 
-### Create and activate a virtual environment (Windows)
+### Create a Virtual Environment
 
 ```bash
 python -m venv venv
+```
+
+### Activate the Environment (Windows)
+
+```bash
 venv\Scripts\activate
 ```
 
-### Install dependencies
+### Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Start the application
+### Run the Streamlit Application
 
 ```bash
 streamlit run src/app.py
 ```
 
-If your model file or dataset is stored at a different path, update the corresponding path in the application before running it.
+The application should open in your browser.
 
-## 10. Screenshots
+**Note:** Ensure that the trained model and any required data files are available at the paths configured in the application. Check the dataset's redistribution terms before uploading it to a public repository.
 
-Add your actual application screenshots to the `screenshots/` folder using these filenames, or change the image paths below to match your filenames.
+## 12. Future Improvements
 
-### Dashboard overview
-![Dashboard overview](screenshots/dashboard.png)
+- Compare Random Forest with XGBoost and other boosting algorithms.
+- Improve model precision while maintaining useful recall.
+- Implement SHAP for model explainability.
+- Introduce customer segmentation.
+- Monitor model performance and data drift.
+- Deploy the application to a cloud platform.
+- Develop a more comprehensive customer retention recommendation system.
 
-### Customer prediction
-![Customer prediction](screenshots/prediction.png)
+## 13. Disclaimer
 
-### Business analytics
-![Business analytics](screenshots/analytics.png)
+The predictions generated by this application are estimates based on historical customer data. They are intended to support business analysis and decision-making, not replace human judgement.
 
-### Model performance
-![Model performance](screenshots/performance.png)
-
-## 11. Possible Future Improvements
-
-- Compare Random Forest with gradient boosting models.
-- Improve precision while maintaining useful churn recall.
-- Add SHAP-based model explanations.
-- Add customer segmentation.
-- Track model performance and data drift.
-- Deploy the application to a cloud hosting platform.
-
-## 12. Disclaimer
-
-Predictions are estimates based on historical data. They should support human review and business decision-making, not replace it.
+---
 
 ## Author
 
-Data Science portfolio project.
+**Farman Khan**
+B.Sc. Data Science
+Aspiring Data Scientist | Machine Learning | Data Analytics
+
+This project was developed as part of my Data Science portfolio to demonstrate practical skills in data analysis, machine learning, predictive modelling, and application development.
+
+**GitHub:** [https://github.com/farmankhan9353-stack/customer-churn-prediction..git](https://github.com/farmankhan9353-stack/customer-churn-prediction..git)
